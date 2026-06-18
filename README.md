@@ -25,6 +25,8 @@ I’m a Senior Software Engineer specializing in Flutter and Node.js.
 
 I build scalable mobile and web applications with a strong focus on performance, clean structure, and long-term maintainability. I also work on custom AI solutions that help businesses automate workflows and improve efficiency.
 
+My Portfolio: https://umeriplex.vercel.app/
+
 ---
 
 ## ⚡ What I Do  
